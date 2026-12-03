@@ -1,0 +1,169 @@
+{
+  "generatedAt": "2026-12-03T10:30:12.929807+00:00",
+  "sourceMeasurements": "measurements-2026-12-03.json",
+  "benchmark": "SPY",
+  "metric": "excessReturnPct",
+  "note": "過去の実測の分布です。予想ではありません。",
+  "patterns": {
+    "buy|74-80": {
+      "direction": "buy",
+      "scoreBand": "74-80",
+      "checkpoints": {
+        "d1": {
+          "medianPct": -0.2776,
+          "q25Pct": -2.4941,
+          "q75Pct": 2.9797,
+          "n": 98
+        },
+        "d5": {
+          "medianPct": 0.8715,
+          "q25Pct": -1.2457,
+          "q75Pct": 5.3752,
+          "n": 76
+        },
+        "d20": null,
+        "d60": null
+      }
+    },
+    "buy|<=73": {
+      "direction": "buy",
+      "scoreBand": "<=73",
+      "checkpoints": {
+        "d1": {
+          "medianPct": -0.1011,
+          "q25Pct": -2.7398,
+          "q75Pct": 3.5461,
+          "n": 602
+        },
+        "d5": {
+          "medianPct": -0.1067,
+          "q25Pct": -7.0408,
+          "q75Pct": 5.4289,
+          "n": 458
+        },
+        "d20": null,
+        "d60": null
+      }
+    },
+    "buy|>=81": {
+      "direction": "buy",
+      "scoreBand": ">=81",
+      "checkpoints": {
+        "d1": {
+          "medianPct": 0.8817,
+          "q25Pct": -1.5221,
+          "q75Pct": 3.8687,
+          "n": 44
+        },
+        "d5": {
+          "medianPct": 2.0642,
+          "q25Pct": 0.0365,
+          "q75Pct": 6.5388,
+          "n": 32
+        },
+        "d20": null,
+        "d60": null
+      }
+    },
+    "mixed|74-80": {
+      "direction": "mixed",
+      "scoreBand": "74-80",
+      "checkpoints": {
+        "d1": {
+          "medianPct": 2.8774,
+          "q25Pct": 2.8774,
+          "q75Pct": 2.8774,
+          "n": 1
+        },
+        "d5": {
+          "medianPct": -12.5436,
+          "q25Pct": -12.5436,
+          "q75Pct": -12.5436,
+          "n": 1
+        },
+        "d20": null,
+        "d60": null
+      }
+    },
+    "mixed|<=73": {
+      "direction": "mixed",
+      "scoreBand": "<=73",
+      "checkpoints": {
+        "d1": {
+          "medianPct": 3.8816,
+          "q25Pct": 3.7125,
+          "q75Pct": 5.4131,
+          "n": 4
+        },
+        "d5": {
+          "medianPct": -1.1769,
+          "q25Pct": -2.5522,
+          "q75Pct": 3.5907,
+          "n": 4
+        },
+        "d20": null,
+        "d60": null
+      }
+    },
+    "mixed|>=81": {
+      "direction": "mixed",
+      "scoreBand": ">=81",
+      "checkpoints": {
+        "d1": {
+          "medianPct": -3.3721,
+          "q25Pct": -3.3721,
+          "q75Pct": -3.3721,
+          "n": 1
+        },
+        "d5": {
+          "medianPct": 19.0147,
+          "q25Pct": 19.0147,
+          "q75Pct": 19.0147,
+          "n": 1
+        },
+        "d20": null,
+        "d60": null
+      }
+    },
+    "sell|74-80": {
+      "direction": "sell",
+      "scoreBand": "74-80",
+      "checkpoints": {
+        "d1": {
+          "medianPct": 1.9889,
+          "q25Pct": -1.3514,
+          "q75Pct": 4.5267,
+          "n": 14
+        },
+        "d5": {
+          "medianPct": 3.4691,
+          "q25Pct": 0.8508,
+          "q75Pct": 8.3015,
+          "n": 11
+        },
+        "d20": null,
+        "d60": null
+      }
+    },
+    "sell|<=73": {
+      "direction": "sell",
+      "scoreBand": "<=73",
+      "checkpoints": {
+        "d1": {
+          "medianPct": 0.5573,
+          "q25Pct": -1.6235,
+          "q75Pct": 2.0024,
+          "n": 99
+        },
+        "d5": {
+          "medianPct": 1.278,
+          "q25Pct": -1.3181,
+          "q75Pct": 4.9601,
+          "n": 80
+        },
+        "d20": null,
+        "d60": null
+      }
+    }
+  }
+}
